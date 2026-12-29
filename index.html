@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$TRACE Declassified Dossier</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,800&display=swap">
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}
+body{margin:0}a{color:#1c1810}a:hover{color:#9a3208}
+.w{max-width:920px;margin:0 auto}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;align-items:flex-end}
+.tab{flex:1 1 90px;min-height:44px;border:1px solid #6b5528;border-bottom:0;border-radius:10px 14px 0 0;background:#d6b76c;color:#1c1810;font:600 12px 'IBM Plex Mono',monospace;cursor:pointer}
+.on{background:#f6ebcb;min-height:54px}
+.paper{background:#f6ebcb;border:1px solid #6b5528;padding:clamp(20px,5vw,56px);min-height:620px;box-shadow:6px 6px 0 #a98c4c}
+.m{font:400 13px/1.7 'IBM Plex Mono',monospace}
+h1{font-size:clamp(46px,11vw,112px);line-height:.95;margin:16px 0;font-weight:800}
+h2{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 20px;font-weight:800}
+p,li{font-size:19px;line-height:1.6;max-width:65ch}
+s{text-decoration-color:#b83d0a;text-decoration-thickness:.12em}
+.stamp{display:inline-block;border:5px double #a8360a;color:#a8360a;padding:2px 14px;transform:rotate(-5deg);font-weight:800}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:2px solid #1c1810;background:transparent;color:#1c1810;font:600 14px 'IBM Plex Mono',monospace;text-decoration:none;cursor:pointer}
+.o{background:#b83d0a;color:#fff}.k{background:#1c1810;color:#fff}
+.b:active{transform:translateY(2px)}
+button:focus-visible,a:focus-visible{outline:3px solid #155e9c;outline-offset:2px}
+.box{border:2px dashed #1c1810;padding:16px;overflow-wrap:anywhere}
+.q{display:grid;grid-template-columns:130px 1fr;gap:8px;border-bottom:1px solid #c5ab70;padding:10px 0}
+.big{font-size:clamp(56px,14vw,120px);font-weight:800;line-height:1}
+.fx{position:absolute;width:0;height:0;pointer-events:none;z-index:5}
+.fx i,.fx b{position:absolute;opacity:0;transform:translate(-50%,-50%)}
+.fx i{width:190px;height:240px;border-radius:50%;background:repeating-radial-gradient(ellipse,transparent 0 7px,rgba(184,61,10,.6) 8px 10px)}
+.fx b{font:600 22px 'IBM Plex Mono',monospace;color:#a8360a;border:3px double #a8360a;padding:2px 10px;white-space:nowrap}
+.fa i{animation:ra .9s ease-out}.fb i{animation:rb .9s ease-out}.fa b{animation:sa 1.2s ease-out}.fb b{animation:sb 1.2s ease-out}
+@keyframes ra{from{opacity:.9;transform:translate(-50%,-50%) scale(.1)}to{opacity:0;transform:translate(-50%,-50%) scale(1.5)}}
+@keyframes rb{from{opacity:.9;transform:translate(-50%,-50%) scale(.1)}to{opacity:0;transform:translate(-50%,-50%) scale(1.5)}}
+@keyframes sa{0%{opacity:0;transform:translate(-50%,-50%) rotate(-12deg) scale(2.4)}20%,60%{opacity:1;transform:translate(-50%,-50%) rotate(-12deg) scale(1)}100%{opacity:0;transform:translate(-50%,-90%) rotate(-12deg)}}
+@keyframes sb{0%{opacity:0;transform:translate(-50%,-50%) rotate(9deg) scale(2.4)}20%,60%{opacity:1;transform:translate(-50%,-50%) rotate(9deg) scale(1)}100%{opacity:0;transform:translate(-50%,-90%) rotate(9deg)}}
+@media(prefers-reduced-motion:reduce){.fx i,.fx b{animation:none!important}}
+@media(max-width:560px){.q{grid-template-columns:1fr;gap:0}.tab{flex-basis:22%}}
+.tabs{position:sticky;top:0;z-index:4;background:#e3c98a;padding-top:6px}
+.paper{min-height:0;margin-bottom:28px;scroll-margin-top:130px}
+.toast{position:fixed;left:12px;right:12px;bottom:12px;z-index:6;background:#1c1810;color:#fff;text-align:center}
+.toast span{display:block;padding:10px}
+.toast span:empty{display:none}
+</style>
+</head>
+<body>
+<div id="root" style="position:relative;overflow:clip;background:#e3c98a;color:#1c1810;font-family:'Newsreader',Georgia,serif;min-height:100vh;padding:20px 12px 40px">
+<div class="w">
+<div class="m" style="margin-bottom:12px">$TRACE / On-Chain Forensics, Meme Edition. Parody file, not a government document.</div>
+<nav class="tabs" aria-label="Dossier folders">
+<button class="tab" data-tab="0" data-on="g0">DOCKET</button>
+<button class="tab" data-tab="1" data-on="g1">TESTIMONY</button>
+<button class="tab" data-tab="2" data-on="g2">STAMP DESK</button>
+<button class="tab" data-tab="3" data-on="g3">ROLL CALL</button>
+<button class="tab" data-tab="4" data-on="g4">ROPE LINE</button>
+<button class="tab" data-tab="5" data-on="g5">STEPS</button>
+<button class="tab" data-tab="6" data-on="g6">FILING</button>
+</nav>
+<main>
+
+<section class="paper" id="s0">
+<div class="m">Docket No. TRACE-001. Status: declassified (by us).</div>
+<h1>STOP CALLING IT <s>SAFE</s><br><span class="stamp">TRACE</span></h1>
+<p>Every wallet leaves footprints. Every transaction leaves a timestamp. Before anyone says “safe,” open the explorer, follow the money, and read the receipts. $TRACE is the meme for people who check.</p>
+<div class="row">
+<button class="b o" data-on="g5">BUY TRACE</button>
+<div data-if="hasChart"><a class="b k" data-href="chartUrl" target="_blank" rel="noopener">CHART</a></div>
+<div data-if="noChart"><button class="b k" data-on="soon">CHART</button></div>
+<div data-if="hasX"><a class="b" data-href="xUrl" target="_blank" rel="noopener">X</a></div>
+<div data-if="noX"><button class="b" data-on="soon">X</button></div>
+</div>
+<div class="box m"><strong>CONTRACT</strong><br><span data-t="ca"></span><br><button class="b k" style="margin-top:12px" data-on="copy">COPY CA</button></div>
+</section>
+
+<section class="paper" id="s1">
+<h2>Transcript of Interrogation</h2>
+<div class="m">Fictional hearing. Committee on Things That Were “Totally Safe.”</div>
+<div class="q"><b class="m">CHAIR</b><span>State your name for the record.</span></div>
+<div class="q"><b class="m">WITNESSTRACE</b><span>Trace. I follow wallets.</span></div>
+<div class="q"><b class="m">CHAIR</b><span>I was told this token was safe.</span></div>
+<div class="q"><b class="m">WITNESSTRACE</b><span>Told by whom? A profile picture of a frog?</span></div>
+<div class="q"><b class="m">CHAIR</b><span>The frog had a blue checkmark.</span></div>
+<div class="q"><b class="m">WITNESSTRACE</b><span>A checkmark is not a holder distribution.</span></div>
+<div class="q"><b class="m">CHAIR</b><span>Is your own coin safe?</span></div>
+<div class="q"><b class="m">WITNESSTRACE</b><span>No. It is a meme coin. It can go to zero. Put that in bold.</span></div>
+<div class="q"><b class="m">CHAIR</b><span><strong>Let the record show: it can go to zero.</strong></span></div>
+</section>
+
+<section class="paper" id="s2">
+<h2>Stamp Desk</h2>
+<p>Take a word people abuse. Correct it with force.</p>
+<div style="text-align:center;padding:24px 0;min-height:230px">
+<div data-if="clean"><div class="big"><span data-t="word"></span></div></div>
+<div data-if="stamped"><div class="big"><s><span data-t="word"></span></s></div><div class="stamp" style="font-size:clamp(24px,6vw,44px);margin-top:20px">VERIFIED / TRACE</div></div>
+</div>
+<div class="row" style="justify-content:center"><button class="b o" data-on="slam">SLAM THE STAMP</button></div>
+<div class="m" style="text-align:center" aria-live="polite">Stamps slammed: <span data-t="stamps"></span><br>Parody stamp. It verifies nothing.</div>
+</section>
+
+<section class="paper" id="s3">
+<h2>Roll Call</h2>
+<p>Motion: “Check the chain before you believe the chat.”</p>
+<div class="row" style="text-align:center">
+<div class="box" style="flex:1"><div class="big">312</div><div class="m">AYE</div></div>
+<div class="box" style="flex:1"><div class="big">0</div><div class="m">NAY</div></div>
+</div>
+<button class="b k" data-on="bang">BANG THE GAVEL</button>
+<div data-if="banged"><p aria-live="polite"><span class="stamp">MOTION CARRIED</span></p><div class="m">Gavel strikes: <span data-t="bangs"></span></div></div>
+<p class="m">A made-up vote by a made-up committee. Not real holders or lawmakers.</p>
+</section>
+
+<section class="paper" id="s4">
+<h2>Rope Line</h2>
+<p>Stand behind the rope and read this first.</p>
+<ul>
+<li>$TRACE is a parody and an experiment. It is not an investigation service or a security audit.</li>
+<li>No promised returns, no roadmap to riches, no official endorsement.</li>
+<li>No government body, court, or agency is involved.</li>
+<li>Verify the contract address yourself. Copycat tokens are common.</li>
+<li>Nobody from this file will ever need your seed phrase.</li>
+</ul>
+</section>
+
+<section class="paper" id="s5">
+<h2>Three Steps on Solana</h2>
+<ol>
+<li><strong>Get a wallet.</strong> Install <a href="https://phantom.com" target="_blank" rel="noopener">Phantom</a> or <a href="https://solflare.com" target="_blank" rel="noopener">Solflare</a>. Keep the seed phrase offline.</li>
+<li><strong>Add SOL.</strong> Buy it on an exchange and send it to your wallet. Leave some for fees.</li>
+<li><strong>Swap on <a href="https://pump.fun" target="_blank" rel="noopener">Pump.fun</a>.</strong> Connect, paste the official CA, check it twice, then confirm.</li>
+</ol>
+<div class="box m"><span data-t="ca"></span><br><button class="b o" style="margin-top:12px" data-on="copy">COPY CA</button></div>
+</section>
+
+<section class="paper" id="s6">
+<h2>The Filing</h2>
+<div class="q"><b class="m">Name</b><span>TRACE</span></div>
+<div class="q"><b class="m">Ticker</b><span>$TRACE</span></div>
+<div class="q"><b class="m">Chain</b><span>Solana</span></div>
+<div class="q"><b class="m">Contract</b><span class="m" style="overflow-wrap:anywhere"><span data-t="ca"></span></span></div>
+<div class="q"><b class="m">X</b><span><span data-t="xLabel"></span></span></div>
+<div class="q"><b class="m">Supply</b><span>[TO BE ANNOUNCED]</span></div>
+<p><strong>Disclaimer:</strong> $TRACE is an experimental meme coin with no intrinsic value or expected return. You can lose everything you put in. Nothing here is financial advice.</p>
+</section>
+
+<div class="m toast" role="status"><span data-t="note"></span></div>
+</main>
+</div>
+</div>
+<script>
+// Isi setelah launch
+const CA = '';
+const X_URL = '';
+const CHART_URL = '';
+const WORDS = ['SAFE','GUARANTEED','RISK-FREE','TRUST ME'];
+const s = {tab:0, note:'', stamps:0, stamped:false, i:0, bangs:0, taps:0};
+const $$ = q => document.querySelectorAll(q);
+function render(){
+  const v = {ca: CA || '[CONTRACT ADDRESS: TO BE ANNOUNCED]', xUrl:X_URL, chartUrl:CHART_URL,
+    hasX:!!X_URL, noX:!X_URL, hasChart:!!CHART_URL, noChart:!CHART_URL,
+    xLabel: X_URL || '[X ACCOUNT: TO BE ANNOUNCED]', note:s.note, stamps:s.stamps, bangs:s.bangs,
+    word:WORDS[s.i], stamped:s.stamped, clean:!s.stamped, banged:s.bangs>0};
+  for(let n=0;n<7;n++) v['p'+n] = s.tab===n;
+  $$('[data-if]').forEach(e => e.hidden = !v[e.dataset.if]);
+  $$('[data-t]').forEach(e => e.textContent = v[e.dataset.t]);
+  $$('[data-href]').forEach(e => { if(v[e.dataset.href]) e.href = v[e.dataset.href]; });
+  $$('[data-tab]').forEach(e => e.classList.toggle('on', +e.dataset.tab===s.tab));
+}
+function copy(){
+  if(!CA){ s.note='No contract address yet. Nothing was copied.'; return render(); }
+  const done = ok => { s.note = ok ? 'CA copied.' : 'Copy failed. Press and hold the address to copy it.'; render(); };
+  const old = () => { const t=document.createElement('textarea'); t.value=CA; document.body.appendChild(t); t.select();
+    let ok=false; try{ok=document.execCommand('copy')}catch(e){} t.remove(); done(ok); };
+  navigator.clipboard ? navigator.clipboard.writeText(CA).then(()=>done(true), old) : old();
+}
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-on]'); if(!el) return;
+  const a = el.dataset.on;
+  if(a[0]==='g'){ s.tab=+a[1]; s.note=''; document.getElementById('s'+a[1]).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+  if(a==='soon') s.note='This link has not been published yet.';
+  if(a==='slam'){ if(s.stamped) s.i=(s.i+1)%WORDS.length; s.stamped=true; s.stamps++; }
+  if(a==='bang') s.bangs++;
+  if(a==='copy') return copy();
+  render();
+});
+document.addEventListener('pointerdown', e => {
+  const root=document.getElementById('root'), r=root.getBoundingClientRect(), d=document.createElement('div');
+  d.className = 'fx ' + (s.taps%2 ? 'fb' : 'fa');
+  d.innerHTML = '<i></i><b>' + ['TRACED','EVIDENCE','FOLLOW IT','$TRACE'][s.taps++%4] + '</b>';
+  d.style.left=(e.clientX-r.left)+'px'; d.style.top=(e.clientY-r.top)+'px';
+  root.appendChild(d); setTimeout(()=>d.remove(), 1300);
+});
+addEventListener('scroll', () => {
+  let t=0; $$('section').forEach((e,n)=>{ if(e.getBoundingClientRect().top < innerHeight*0.4) t=n; });
+  if(innerHeight+scrollY >= document.body.scrollHeight-4) t=6;
+  if(t!==s.tab){ s.tab=t; $$('[data-tab]').forEach(e => e.classList.toggle('on', +e.dataset.tab===t)); }
+}, {passive:true});
+render();
+</script>
+</body>
+</html>
